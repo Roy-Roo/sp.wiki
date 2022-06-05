@@ -1,4 +1,6 @@
-### 編譯器加上 do ... while 語法的程式碼
+# 編譯器加上 do ... while 語法的程式碼
+
+### 程式碼
 ```
 #include <assert.h>
 #include "compiler.h"
@@ -137,7 +139,7 @@ void parse() {
 }
 ```
 
-# 執行結果
+### 執行結果
 ```
 s=0;
 i=1;
