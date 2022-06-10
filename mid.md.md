@@ -85,6 +85,10 @@ else :
 
    * 2.資料有無的判斷
 
+> 執行結果 : 
+![image](https://user-images.githubusercontent.com/79677973/173116228-b8ade1a5-1903-413c-a4ce-baef1a603621.png)
+
+
 > 參考資料 : 
 
    * [證交所股票價格爬蟲實作教學(Let’s crawl stock price)](https://www.knowslist.com/a/P7AJGPlaqpM)
