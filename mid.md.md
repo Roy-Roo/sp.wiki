@@ -38,12 +38,12 @@ if cleaned_data == [] :
    print("datestr +今天是休息日")
 ```
 
-> 整理一些字串：
+> 字串整理：
 ```
 df = df.apply(lambda s: pd.to_numeric(s.astype(str).str.replace(",", "").replace("+", "1").replace("-", "-1"), errors='coerce'))
 ```
 
-> 顯示出來 : 
+> 顯示(Excel檔案呈現) : 
 ```
 df = pd.DataFrame(cleaned_data, columns = cleaned_data[0])
 df = df.set_index('證券代號')[1:]
