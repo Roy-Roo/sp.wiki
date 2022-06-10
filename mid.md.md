@@ -38,11 +38,6 @@ if cleaned_data == [] :
    print("datestr +今天是休息日")
 ```
 
-> 字串整理：
-```
-df = df.apply(lambda s: pd.to_numeric(s.astype(str).str.replace(",", "").replace("+", "1").replace("-", "-1"), errors='coerce'))
-```
-
 > 顯示(Excel檔案呈現) : 
 ```
 df = pd.DataFrame(cleaned_data, columns = cleaned_data[0])
@@ -86,7 +81,10 @@ else :
 
 > 執行結果(20220611與20220610當範例) : 
 
-   * ![image](https://user-images.githubusercontent.com/79677973/173116582-59983b78-f6e1-4808-8e0b-b82ba938e35c.png)
+   * 20220611![image](https://user-images.githubusercontent.com/79677973/173117624-b5f772b5-d510-4e59-bda6-0f83d6d5042d.png)
+
+   * 20220610![image](https://user-images.githubusercontent.com/79677973/173117771-1a27a3ac-f32d-4da4-88b7-50466dd50f75.png)
+
 
 > 參考資料 : 
 
