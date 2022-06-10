@@ -79,6 +79,12 @@ else :
     xw.view(df)
 ```
 
+> 改動部分 : 
+
+   * 1.新增當日日期的擷取
+
+   * 2.資料判斷
+
 > 參考資料 : 
 
    * [證交所股票價格爬蟲實作教學(Let’s crawl stock price)](https://www.knowslist.com/a/P7AJGPlaqpM)
