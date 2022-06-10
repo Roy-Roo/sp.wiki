@@ -73,7 +73,6 @@ for da in data.split('\n'):
 if cleaned_data == [] :
    print(datestr +"今天是休息日")
 else :
-    df = df.apply(lambda s: pd.to_numeric(s.astype(str).str.replace(",", "").replace("+", "1").replace("-", "-1"), errors='coerce'))
     df = pd.DataFrame(cleaned_data, columns = cleaned_data[0])
     df = df.set_index('證券代號')[1:]
     xw.view(df)
