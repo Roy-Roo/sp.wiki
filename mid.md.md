@@ -85,9 +85,9 @@ else :
 
    * 2.資料有無的判斷
 
-> 執行結果 : 
-![image](https://user-images.githubusercontent.com/79677973/173116228-b8ade1a5-1903-413c-a4ce-baef1a603621.png)
+> 執行結果(20220611與20220610當範例) : 
 
+   * ![image](https://user-images.githubusercontent.com/79677973/173116582-59983b78-f6e1-4808-8e0b-b82ba938e35c.png)
 
 > 參考資料 : 
 
