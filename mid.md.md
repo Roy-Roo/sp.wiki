@@ -73,18 +73,17 @@ else :
     xw.view(df)
 ```
 
-> 改動部分 : 
-
-   * 1.新增當日日期的擷取
-
-   * 2.資料有無的判斷
-
 > 執行結果(20220611與20220610當範例) : 
 
    * 20220611![image](https://user-images.githubusercontent.com/79677973/173117624-b5f772b5-d510-4e59-bda6-0f83d6d5042d.png)
 
    * 20220610![image](https://user-images.githubusercontent.com/79677973/173117771-1a27a3ac-f32d-4da4-88b7-50466dd50f75.png)
 
+> 改動部分 : 
+
+   * 1.新增當日日期的擷取
+
+   * 2.資料有無的判斷
 
 > 參考資料 : 
 
