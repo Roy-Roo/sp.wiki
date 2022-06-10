@@ -18,7 +18,7 @@ datestr = str(today).replace('-','')
 
 > 下載股價 : 
 ```
-url = 'https://www.twse.com.tw/exchangeReport/MI_INDEX?response=csv&date='+datestr+'&type=ALL'
+url = 'https://www.twse.com.tw/exchangeReport/MI_INDEX?response=csv&date=' + datestr + '&type=ALL'
 res = requests.get(url)
 data = res.text 
 ```
@@ -60,7 +60,7 @@ from datetime import date
 today = date.today()
 datestr = str(today).replace('-','')
 
-url = 'https://www.twse.com.tw/exchangeReport/MI_INDEX?response=csv&date='+datestr+'&type=ALL'
+url = 'https://www.twse.com.tw/exchangeReport/MI_INDEX?response=csv&date=' + datestr + '&type=ALL'
 res = requests.get(url)
 data = res.text 
 
