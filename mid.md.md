@@ -88,3 +88,5 @@ else :
 > 參考資料 : 
 
    * [台股資料爬蟲─Python筆記(1)](https://hackmd.io/@s02260441/HJcMcnds8)
+
+   * [python爬蟲 - 個股歷年股價資訊](https://medium.com/renee0918/python-%E7%88%AC%E5%8F%96%E5%80%8B%E8%82%A1%E6%AD%B7%E5%B9%B4%E8%82%A1%E5%83%B9%E8%B3%87%E8%A8%8A-b6bc594c8a95)
