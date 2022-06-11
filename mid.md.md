@@ -87,4 +87,4 @@ else :
 
 > 參考資料 : 
 
-   * [證交所股票價格爬蟲實作教學(Let’s crawl stock price)](https://www.knowslist.com/a/P7AJGPlaqpM)
+   * [台股資料爬蟲─Python筆記(1)](https://hackmd.io/@s02260441/HJcMcnds8)
